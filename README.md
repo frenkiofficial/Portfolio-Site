@@ -81,7 +81,6 @@ This project is designed to be easily adaptable for your own profile. Here’s h
     *   GitHub: [@frenkiofficial](https://github.com/frenkiofficial)
     *   Twitter: [@officialfrenki](https://twitter.com/officialfrenki)
     *   Telegram: [@FrenkiOfficial](https://t.me/FrenkiOfficial)
-    *   Fiverr: [frenkimusic](https://fiverr.com/frenkimusic)
     *   Hugging Face: [@frenkiofficial](https://huggingface.co/frenkiofficial)
 
 ## 📄 License
