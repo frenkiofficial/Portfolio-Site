@@ -134,6 +134,18 @@
     "live": "https://frenkiofficial.github.io/ai-whatsapp-autoreply-simulator/",
     "repo": "https://github.com/frenkiofficial/ai-whatsapp-autoreply-simulator",
     "desc": "Set up auto-reply rules for a small shop and test them in a live phone-style chat: keyword matching, order-number detection, after-hours mode and match-rate stats."
+   },
+   {
+    "name": "AI Meeting Notes Summarizer",
+    "live": "https://frenkiofficial.github.io/ai-meeting-notes-summarizer/",
+    "repo": "https://github.com/frenkiofficial/ai-meeting-notes-summarizer",
+    "desc": "Paste raw meeting notes and get a 4-sentence summary, key decisions, and action items with owners and due dates — with progress tracking, owner filters, and a downloadable summary."
+   },
+   {
+    "name": "AI Quote Calculator",
+    "live": "https://frenkiofficial.github.io/ai-quote-calculator/",
+    "repo": "https://github.com/frenkiofficial/ai-quote-calculator",
+    "desc": "Instant service quotes for freelancers: pick services and add-ons, apply client-type discounts, add tax, and switch currency (USD, EUR, AUD, IDR) — with sample quotes and copyable output."
    }
   ],
   "specialties": [
