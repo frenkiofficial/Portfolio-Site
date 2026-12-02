@@ -146,6 +146,18 @@
     "live": "https://frenkiofficial.github.io/ai-quote-calculator/",
     "repo": "https://github.com/frenkiofficial/ai-quote-calculator",
     "desc": "Instant service quotes for freelancers: pick services and add-ons, apply client-type discounts, add tax, and switch currency (USD, EUR, AUD, IDR) — with sample quotes and copyable output."
+   },
+   {
+    "name": "AI Cold Email Personalizer",
+    "live": "https://frenkiofficial.github.io/ai-cold-email-personalizer/",
+    "repo": "https://github.com/frenkiofficial/ai-cold-email-personalizer",
+    "desc": "Turn a lead's name, company, and pain point into a personal outreach email: 4 templates, 3 tones, a 0–100 personalization score, 5 subject-line ideas, and a spam-trigger check — with copy-ready output."
+   },
+   {
+    "name": "AI Social Proof Generator",
+    "live": "https://frenkiofficial.github.io/ai-social-proof-generator/",
+    "repo": "https://github.com/frenkiofficial/ai-social-proof-generator",
+    "desc": "Turn happy customers into testimonials that sell: live average rating and star distribution, a 0–100 trust score per testimonial, and one-click formatting for a website card, Instagram caption, or Google review."
    }
   ],
   "specialties": [
