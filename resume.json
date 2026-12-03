@@ -158,6 +158,18 @@
     "live": "https://frenkiofficial.github.io/ai-social-proof-generator/",
     "repo": "https://github.com/frenkiofficial/ai-social-proof-generator",
     "desc": "Turn happy customers into testimonials that sell: live average rating and star distribution, a 0–100 trust score per testimonial, and one-click formatting for a website card, Instagram caption, or Google review."
+   },
+   {
+    "name": "Shipping Cost Calculator",
+    "live": "https://frenkiofficial.github.io/shipping-cost-calculator/",
+    "repo": "https://github.com/frenkiofficial/shipping-cost-calculator",
+    "desc": "Work out delivery costs before you ship: 10 destination zones, volumetric weight, 3 couriers compared side by side, insurance and promo codes — with a full price breakdown."
+   },
+   {
+    "name": "Shop Stock Tracker",
+    "live": "https://frenkiofficial.github.io/shop-stock-tracker/",
+    "repo": "https://github.com/frenkiofficial/shop-stock-tracker",
+    "desc": "Know what's on your shelves at a glance: live inventory value and potential revenue, low-stock alerts, one-click sales and restocks, and a full sales log for a small shop."
    }
   ],
   "specialties": [
