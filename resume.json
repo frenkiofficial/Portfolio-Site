@@ -170,6 +170,18 @@
     "live": "https://frenkiofficial.github.io/shop-stock-tracker/",
     "repo": "https://github.com/frenkiofficial/shop-stock-tracker",
     "desc": "Know what's on your shelves at a glance: live inventory value and potential revenue, low-stock alerts, one-click sales and restocks, and a full sales log for a small shop."
+   },
+   {
+    "name": "AI Expense Tracker",
+    "live": "https://frenkiofficial.github.io/ai-expense-tracker/",
+    "repo": "https://github.com/frenkiofficial/ai-expense-tracker",
+    "desc": "Track every business expense in one place: live totals, monthly spend, per-category budgets with over-budget alerts, filters and search — with sample data for a freelance studio."
+   },
+   {
+    "name": "AI Customer Feedback Analyzer",
+    "live": "https://frenkiofficial.github.io/ai-customer-feedback-analyzer/",
+    "repo": "https://github.com/frenkiofficial/ai-customer-feedback-analyzer",
+    "desc": "Turn customer comments into decisions: rule-based sentiment scores, theme tagging for quality, shipping, price and support, filters and a one-line insight — no API key needed."
    }
   ],
   "specialties": [
