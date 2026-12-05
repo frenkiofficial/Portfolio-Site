@@ -182,6 +182,18 @@
     "live": "https://frenkiofficial.github.io/ai-customer-feedback-analyzer/",
     "repo": "https://github.com/frenkiofficial/ai-customer-feedback-analyzer",
     "desc": "Turn customer comments into decisions: rule-based sentiment scores, theme tagging for quality, shipping, price and support, filters and a one-line insight — no API key needed."
+   },
+   {
+    "name": "Staff Shift Scheduler",
+    "live": "https://frenkiofficial.github.io/staff-shift-scheduler/",
+    "repo": "https://github.com/frenkiofficial/staff-shift-scheduler",
+    "desc": "Plan a whole week of shop shifts in minutes: assign staff to Morning, Afternoon and Evening shifts, block double-booking, flag uncovered shifts, and see hours and labor cost per person at a glance."
+   },
+   {
+    "name": "Payroll & Overtime Calculator",
+    "live": "https://frenkiofficial.github.io/payroll-overtime-calculator/",
+    "repo": "https://github.com/frenkiofficial/payroll-overtime-calculator",
+    "desc": "Run a small team's weekly payroll in one place: regular, overtime (1.5x) and double-time (2x) pay, progressive tax, health and retirement deductions, and a payslip for every employee."
    }
   ],
   "specialties": [
