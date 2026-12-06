@@ -194,6 +194,18 @@
     "live": "https://frenkiofficial.github.io/payroll-overtime-calculator/",
     "repo": "https://github.com/frenkiofficial/payroll-overtime-calculator",
     "desc": "Run a small team's weekly payroll in one place: regular, overtime (1.5x) and double-time (2x) pay, progressive tax, health and retirement deductions, and a payslip for every employee."
+   },
+   {
+    "name": "Lead Magnet Builder",
+    "live": "https://frenkiofficial.github.io/ai-lead-magnet-builder/",
+    "repo": "https://github.com/frenkiofficial/ai-lead-magnet-builder",
+    "desc": "Turn a topic into a freebie people trade their email for: 6 magnet formats with appeal scores, headlines, full outlines and subscriber estimates — plus a library of proven ideas."
+   },
+   {
+    "name": "Testimonial Collector",
+    "live": "https://frenkiofficial.github.io/ai-testimonial-collector/",
+    "repo": "https://github.com/frenkiofficial/ai-testimonial-collector",
+    "desc": "Collect customer reviews, see your average rating and star breakdown at a glance, approve the good ones, and turn them into website-ready proof with a request message and embed code."
    }
   ],
   "specialties": [
