@@ -206,6 +206,18 @@
     "live": "https://frenkiofficial.github.io/ai-testimonial-collector/",
     "repo": "https://github.com/frenkiofficial/ai-testimonial-collector",
     "desc": "Collect customer reviews, see your average rating and star breakdown at a glance, approve the good ones, and turn them into website-ready proof with a request message and embed code."
+   },
+   {
+    "name": "Product Catalog Builder",
+    "live": "https://frenkiofficial.github.io/product-catalog-builder/",
+    "repo": "https://github.com/frenkiofficial/product-catalog-builder",
+    "desc": "Build a shop catalog in minutes: search, category filters, sorting, featured items, live inventory value and low-stock alerts — with a one-click product listing to copy."
+   },
+   {
+    "name": "Discount & Tax Calculator",
+    "live": "https://frenkiofficial.github.io/discount-tax-calculator/",
+    "repo": "https://github.com/frenkiofficial/discount-tax-calculator",
+    "desc": "Price it right before you sell: stacked discounts, coupon codes, bulk tiers and tax — with a full breakdown, total savings and price per unit."
    }
   ],
   "specialties": [
