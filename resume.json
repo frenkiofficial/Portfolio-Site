@@ -218,6 +218,18 @@
     "live": "https://frenkiofficial.github.io/discount-tax-calculator/",
     "repo": "https://github.com/frenkiofficial/discount-tax-calculator",
     "desc": "Price it right before you sell: stacked discounts, coupon codes, bulk tiers and tax — with a full breakdown, total savings and price per unit."
+   },
+   {
+    "name": "AI Appointment Reminder Bot",
+    "live": "https://frenkiofficial.github.io/ai-appointment-reminder-bot/",
+    "repo": "https://github.com/frenkiofficial/ai-appointment-reminder-bot",
+    "desc": "Cut no-shows before they cost you a slot: every booking gets a 24-hour, 2-hour and follow-up reminder in your tone, on WhatsApp, SMS or email — with a no-show risk score per client."
+   },
+   {
+    "name": "AI Pricing Calculator",
+    "live": "https://frenkiofficial.github.io/ai-pricing-calculator/",
+    "repo": "https://github.com/frenkiofficial/ai-pricing-calculator",
+    "desc": "Stop guessing prices: real costs, target margin, demand and client value become a defensible price with profit per sale, a competitor comparison and a three-tier offer."
    }
   ],
   "specialties": [
