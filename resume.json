@@ -230,6 +230,18 @@
     "live": "https://frenkiofficial.github.io/ai-pricing-calculator/",
     "repo": "https://github.com/frenkiofficial/ai-pricing-calculator",
     "desc": "Stop guessing prices: real costs, target margin, demand and client value become a defensible price with profit per sale, a competitor comparison and a three-tier offer."
+   },
+   {
+    "name": "Table Reservation Manager",
+    "live": "https://frenkiofficial.github.io/table-reservation-manager/",
+    "repo": "https://github.com/frenkiofficial/table-reservation-manager",
+    "desc": "Host-stand view for a small restaurant: tonight's bookings, party sizes, tables and waitlist, with one-tap confirm, seat, complete and cancel actions."
+   },
+   {
+    "name": "Shop Order Tracker",
+    "live": "https://frenkiofficial.github.io/shop-order-tracker/",
+    "repo": "https://github.com/frenkiofficial/shop-order-tracker",
+    "desc": "One order board for a shop selling via online store, Instagram and WhatsApp: revenue counts, overdue flags, itemised details and New to Delivered status actions."
    }
   ],
   "specialties": [
