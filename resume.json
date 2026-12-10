@@ -242,6 +242,18 @@
     "live": "https://frenkiofficial.github.io/shop-order-tracker/",
     "repo": "https://github.com/frenkiofficial/shop-order-tracker",
     "desc": "One order board for a shop selling via online store, Instagram and WhatsApp: revenue counts, overdue flags, itemised details and New to Delivered status actions."
+   },
+   {
+    "name": "AI Contract Drafter Lite",
+    "live": "https://frenkiofficial.github.io/ai-contract-drafter-lite/",
+    "repo": "https://github.com/frenkiofficial/ai-contract-drafter-lite",
+    "desc": "Turn a handshake deal into a signable service agreement: fee, duration, revisions, payment terms and toggleable clauses with a completeness score."
+   },
+   {
+    "name": "AI Content Repurposer",
+    "live": "https://frenkiofficial.github.io/ai-content-repurposer/",
+    "repo": "https://github.com/frenkiofficial/ai-content-repurposer",
+    "desc": "One post becomes an X thread, LinkedIn post, Instagram caption and newsletter snippet, with tone and call-to-action controls."
    }
   ],
   "specialties": [
