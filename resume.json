@@ -22,6 +22,12 @@
   "name": "Frenki",
   "selected_work": [
    {
+    "name": "FaceLab AI — Facial Transformation Simulator",
+    "description": "In-browser face simulator for aesthetic clinics: upload a portrait, adjust features with sliders, compare before/after, download. Photo never leaves the browser.",
+    "live": "https://frenkiofficial.github.io/facelab-ai/",
+    "repo": "https://github.com/frenkiofficial/facelab-ai"
+   },
+   {
     "description": "Dark, modern coin shop with a live price ticker, 24h changes, and a buy/sell flow.",
     "live": "https://frenkiofficial.github.io/american-coins-demo/",
     "name": "Coin Shop Demo — American Coins & Currency",
