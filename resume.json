@@ -260,6 +260,18 @@
     "live": "https://frenkiofficial.github.io/ai-content-repurposer/",
     "repo": "https://github.com/frenkiofficial/ai-content-repurposer",
     "desc": "One post becomes an X thread, LinkedIn post, Instagram caption and newsletter snippet, with tone and call-to-action controls."
+   },
+   {
+    "name": "Appointment Booking Form",
+    "live": "https://frenkiofficial.github.io/appointment-booking-form/",
+    "repo": "https://github.com/frenkiofficial/appointment-booking-form",
+    "desc": "Book a salon visit in a minute: pick a service, day and time slot, add extras and see the total before confirming, with the day's bookings and revenue at a glance."
+   },
+   {
+    "name": "Loyalty Points Tracker",
+    "live": "https://frenkiofficial.github.io/loyalty-points-tracker/",
+    "repo": "https://github.com/frenkiofficial/loyalty-points-tracker",
+    "desc": "A coffee-shop loyalty card that runs itself: members earn 10 points per $1, climb Bronze to Gold tiers and redeem points for free drinks, pastries and beans."
    }
   ],
   "specialties": [
