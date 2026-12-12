@@ -272,6 +272,18 @@
     "live": "https://frenkiofficial.github.io/loyalty-points-tracker/",
     "repo": "https://github.com/frenkiofficial/loyalty-points-tracker",
     "desc": "A coffee-shop loyalty card that runs itself: members earn 10 points per $1, climb Bronze to Gold tiers and redeem points for free drinks, pastries and beans."
+   },
+   {
+    "name": "AI Ad Copy Generator",
+    "live": "https://frenkiofficial.github.io/ai-ad-copy-generator/",
+    "repo": "https://github.com/frenkiofficial/ai-ad-copy-generator",
+    "desc": "Turn one offer into three ready-to-run ad variants for Meta, Google or TikTok: headline, primary text, character counts against platform limits and a quality score."
+   },
+   {
+    "name": "AI Menu Description Writer",
+    "live": "https://frenkiofficial.github.io/ai-menu-description-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-menu-description-writer",
+    "desc": "Menu descriptions that sell the dish: pick from 8 dishes, choose an elegant, playful or short tone, and build a live menu preview with allergen notes."
    }
   ],
   "specialties": [
