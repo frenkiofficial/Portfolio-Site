@@ -284,6 +284,18 @@
     "live": "https://frenkiofficial.github.io/ai-menu-description-writer/",
     "repo": "https://github.com/frenkiofficial/ai-menu-description-writer",
     "desc": "Menu descriptions that sell the dish: pick from 8 dishes, choose an elegant, playful or short tone, and build a live menu preview with allergen notes."
+   },
+   {
+    "name": "Repair Job Tracker",
+    "live": "https://frenkiofficial.github.io/repair-job-tracker/",
+    "repo": "https://github.com/frenkiofficial/repair-job-tracker",
+    "desc": "Every repair on the workshop bench at a glance: status from received to collected, parts and labor estimate, deposit paid, balance due and automatic overdue flags."
+   },
+   {
+    "name": "Gift Card Tracker",
+    "live": "https://frenkiofficial.github.io/gift-card-tracker/",
+    "repo": "https://github.com/frenkiofficial/gift-card-tracker",
+    "desc": "Gift cards under control for a boutique: outstanding balances, low-balance and expiring-soon warnings, and the full redemption history of every card."
    }
   ],
   "specialties": [
