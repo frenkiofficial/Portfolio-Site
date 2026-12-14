@@ -296,6 +296,18 @@
     "live": "https://frenkiofficial.github.io/gift-card-tracker/",
     "repo": "https://github.com/frenkiofficial/gift-card-tracker",
     "desc": "Gift cards under control for a boutique: outstanding balances, low-balance and expiring-soon warnings, and the full redemption history of every card."
+   },
+   {
+    "name": "AI Website Audit Lite",
+    "live": "https://frenkiofficial.github.io/ai-website-audit-lite/",
+    "repo": "https://github.com/frenkiofficial/ai-website-audit-lite",
+    "desc": "A 60-second health check for a small-business website: score out of 100 across speed, SEO, mobile, trust and conversion, with a prioritised fix list and the points each fix is worth."
+   },
+   {
+    "name": "AI WhatsApp Broadcast Writer",
+    "live": "https://frenkiofficial.github.io/ai-whatsapp-broadcast-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-whatsapp-broadcast-writer",
+    "desc": "Write a WhatsApp broadcast customers actually read: promo, new-arrival, reminder, win-back and event templates, three personalised variants, a live phone preview and a send-readiness checklist."
    }
   ],
   "specialties": [
