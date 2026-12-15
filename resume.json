@@ -308,6 +308,18 @@
     "live": "https://frenkiofficial.github.io/ai-whatsapp-broadcast-writer/",
     "repo": "https://github.com/frenkiofficial/ai-whatsapp-broadcast-writer",
     "desc": "Write a WhatsApp broadcast customers actually read: promo, new-arrival, reminder, win-back and event templates, three personalised variants, a live phone preview and a send-readiness checklist."
+   },
+   {
+    "name": "Rental Equipment Tracker",
+    "live": "https://frenkiofficial.github.io/rental-equipment-tracker/",
+    "repo": "https://github.com/frenkiofficial/rental-equipment-tracker",
+    "desc": "Track rental gear at a glance: what is out, what is overdue, late fees, due dates and deposits held, with return, extend and new-rental actions."
+   },
+   {
+    "name": "Event Ticket Manager",
+    "live": "https://frenkiofficial.github.io/event-ticket-manager/",
+    "repo": "https://github.com/frenkiofficial/event-ticket-manager",
+    "desc": "Manage event tickets in one place: capacity, tickets sold and left, revenue, sold-out status, sample sales and attendee check-in at the door."
    }
   ],
   "specialties": [
