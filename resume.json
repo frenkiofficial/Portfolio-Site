@@ -320,6 +320,18 @@
     "live": "https://frenkiofficial.github.io/event-ticket-manager/",
     "repo": "https://github.com/frenkiofficial/event-ticket-manager",
     "desc": "Manage event tickets in one place: capacity, tickets sold and left, revenue, sold-out status, sample sales and attendee check-in at the door."
+   },
+   {
+    "name": "AI Review Request Writer",
+    "live": "https://frenkiofficial.github.io/ai-review-request-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-review-request-writer",
+    "desc": "Turn a happy customer into a public review: personal WhatsApp, email, SMS, or Google follow-up messages in three variants, with a send-readiness score, checklist, live preview, and one-click copy."
+   },
+   {
+    "name": "AI Job Posting Writer",
+    "live": "https://frenkiofficial.github.io/ai-job-posting-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-job-posting-writer",
+    "desc": "Draft a clear, inclusive job posting in minutes: role summary, duties, must-have skills, perks, and how to apply, with a posting-quality score and checklist."
    }
   ],
   "specialties": [
