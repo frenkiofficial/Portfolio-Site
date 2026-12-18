@@ -344,6 +344,18 @@
       "live": "https://frenkiofficial.github.io/customer-credit-ledger/",
       "repo": "https://github.com/frenkiofficial/customer-credit-ledger",
       "desc": "A shop credit book that tracks itself: customer balances, instalments, due dates, overdue flags, payment history, search, and filters."
+    },
+    {
+      "name": "AI Customer Win-Back Writer",
+      "live": "https://frenkiofficial.github.io/ai-customer-winback-writer/",
+      "repo": "https://github.com/frenkiofficial/ai-customer-winback-writer",
+      "desc": "Bring lapsed customers back with a personal message, not a blast: WhatsApp, email, and SMS win-back variants referencing their last purchase, with a readiness score, checklist, and one-click copy."
+    },
+    {
+      "name": "AI Product Launch Announcer",
+      "live": "https://frenkiofficial.github.io/ai-product-launch-announcer/",
+      "repo": "https://github.com/frenkiofficial/ai-product-launch-announcer",
+      "desc": "Announce a product launch on every channel from one form: Instagram, WhatsApp, email, and X posts with launch pricing, promo code, readiness checklist, and one-click copy."
     }
   ],
   "specialties": [
