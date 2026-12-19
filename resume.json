@@ -356,6 +356,18 @@
       "live": "https://frenkiofficial.github.io/ai-product-launch-announcer/",
       "repo": "https://github.com/frenkiofficial/ai-product-launch-announcer",
       "desc": "Announce a product launch on every channel from one form: Instagram, WhatsApp, email, and X posts with launch pricing, promo code, readiness checklist, and one-click copy."
+      },
+      {
+        "name": "Inventory Reorder Planner",
+        "live": "https://frenkiofficial.github.io/inventory-reorder-planner/",
+        "repo": "https://github.com/frenkiofficial/inventory-reorder-planner",
+        "desc": "A stock reorder planner for a small shop: reorder points from daily sales and supplier lead time, suggested order quantities rounded to supplier packs, and a purchase-order draft with live totals."
+      },
+      {
+        "name": "Delivery Route Planner",
+        "live": "https://frenkiofficial.github.io/delivery-route-planner/",
+        "repo": "https://github.com/frenkiofficial/delivery-route-planner",
+        "desc": "Sequence a day of local deliveries by nearest stop, with leg distances, arrival times and delivered tracking, plus an urgent-stop insert that re-sequences the whole route.""
     }
   ],
   "specialties": [
