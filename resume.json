@@ -367,7 +367,19 @@
         "name": "Delivery Route Planner",
         "live": "https://frenkiofficial.github.io/delivery-route-planner/",
         "repo": "https://github.com/frenkiofficial/delivery-route-planner",
-        "desc": "Sequence a day of local deliveries by nearest stop, with leg distances, arrival times and delivered tracking, plus an urgent-stop insert that re-sequences the whole route.""
+        "desc": "Sequence a day of local deliveries by nearest stop, with leg distances, arrival times and delivered tracking, plus an urgent-stop insert that re-sequences the whole route."
+      },
+      {
+        "name": "AI Google Business Post Writer",
+        "live": "https://frenkiofficial.github.io/ai-google-business-post-writer/",
+        "repo": "https://github.com/frenkiofficial/ai-google-business-post-writer",
+        "desc": "Turn one update into a ready-to-publish Google Business Profile post: offer, event, product and what's-new types, a Google-style preview card, three variants and a local-search checklist."
+      },
+      {
+        "name": "AI Subscription Reminder Writer",
+        "live": "https://frenkiofficial.github.io/ai-subscription-reminder-writer/",
+        "repo": "https://github.com/frenkiofficial/ai-subscription-reminder-writer",
+        "desc": "Renewal reminders that keep members: WhatsApp, email and SMS variants with price, date and perk up front, stay-discount pricing, a 14-day reminder schedule and a send checklist."
     }
   ],
   "specialties": [
