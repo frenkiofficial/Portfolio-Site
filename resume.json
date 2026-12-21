@@ -380,6 +380,18 @@
         "live": "https://frenkiofficial.github.io/ai-subscription-reminder-writer/",
         "repo": "https://github.com/frenkiofficial/ai-subscription-reminder-writer",
         "desc": "Renewal reminders that keep members: WhatsApp, email and SMS variants with price, date and perk up front, stay-discount pricing, a 14-day reminder schedule and a send checklist."
+    },
+   {
+    "name": "Clinic Queue Manager",
+      "live": "https://frenkiofficial.github.io/clinic-queue-manager/",
+      "repo": "https://github.com/frenkiofficial/clinic-queue-manager",
+      "desc": "Front-desk queue board for a clinic: urgent-first calling, wait estimates from who's ahead, status flow from waiting to done, walk-ins and live search."
+    },
+    {
+      "name": "Parcel Return Tracker",
+      "live": "https://frenkiofficial.github.io/parcel-return-tracker/",
+      "repo": "https://github.com/frenkiofficial/parcel-return-tracker",
+      "desc": "Returns desk for an online store: follow parcels from request to refund, pending-refund totals, 14-day deadline countdowns and due-soon alerts."
     }
   ],
   "specialties": [
