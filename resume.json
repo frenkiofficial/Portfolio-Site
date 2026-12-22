@@ -392,6 +392,18 @@
       "live": "https://frenkiofficial.github.io/parcel-return-tracker/",
       "repo": "https://github.com/frenkiofficial/parcel-return-tracker",
       "desc": "Returns desk for an online store: follow parcels from request to refund, pending-refund totals, 14-day deadline countdowns and due-soon alerts."
+    },
+    {
+      "name": "AI Landing Page Copy Writer",
+      "live": "https://frenkiofficial.github.io/ai-landing-page-copy-writer/",
+      "repo": "https://github.com/frenkiofficial/ai-landing-page-copy-writer",
+      "desc": "Turn one product and one clear benefit into landing page copy: three headline angles, subheadline, proof, offer, guarantee, and a specific call to action — with a page-readiness checklist."
+    },
+    {
+      "name": "AI Event Invitation Writer",
+      "live": "https://frenkiofficial.github.io/ai-event-invitation-writer/",
+      "repo": "https://github.com/frenkiofficial/ai-event-invitation-writer",
+      "desc": "Write event invitations for WhatsApp, email, and Instagram: what, when, where, ticket price, plus-one rule, and RSVP deadline in one clear message, with three variants per event."
     }
   ],
   "specialties": [
