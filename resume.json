@@ -404,6 +404,18 @@
       "live": "https://frenkiofficial.github.io/ai-event-invitation-writer/",
       "repo": "https://github.com/frenkiofficial/ai-event-invitation-writer",
       "desc": "Write event invitations for WhatsApp, email, and Instagram: what, when, where, ticket price, plus-one rule, and RSVP deadline in one clear message, with three variants per event."
+      },
+      {
+        "name": "Course Class Manager",
+        "live": "https://frenkiofficial.github.io/course-class-manager/",
+        "repo": "https://github.com/frenkiofficial/course-class-manager",
+        "desc": "Class board for a learning centre with rosters, seats left, sessions remaining, enrolment and session tracking."
+      },
+      {
+        "name": "Supplier Purchase Tracker",
+        "live": "https://frenkiofficial.github.io/supplier-purchase-tracker/",
+        "repo": "https://github.com/frenkiofficial/supplier-purchase-tracker",
+        "desc": "Purchase-order board tracking supplier orders, in-transit value, invoices due and overdue payments.""
     }
   ],
   "specialties": [
