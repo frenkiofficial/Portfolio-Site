@@ -429,8 +429,20 @@
       "live": "https://frenkiofficial.github.io/catering-order-planner/",
       "repo": "https://github.com/frenkiofficial/catering-order-planner",
       "desc": "Plan catering events by guest count: package quotes with add-ons and deposits, balance due, per-guest cost, and a prep plan for mains, drinks, and desserts that updates as guests change."
-    }
-    ],"specialties": [
+    },
+{
+ "name": "AI Gym Membership Writer",
+ "live": "https://frenkiofficial.github.io/ai-gym-membership-writer/",
+ "repo": "https://github.com/frenkiofficial/ai-gym-membership-writer",
+ "desc": "Writes gym renewal reminders, trial invitations and win-back messages for WhatsApp, SMS or email, with member price after discount, perks and reply actions."
+},
+{
+ "name": "AI Pet Care Reminder Writer",
+ "live": "https://frenkiofficial.github.io/ai-pet-care-reminder-writer/",
+ "repo": "https://github.com/frenkiofficial/ai-pet-care-reminder-writer",
+ "desc": "Writes pet care reminders, grooming offers and food reorder nudges for vet clinics and pet shops on WhatsApp, SMS or email, with owner price after discount and reply actions."
+}
+ ],"specialties": [
    "Websites & Online Stores",
    "Social Media Management",
    "AI Agents & Outreach",
