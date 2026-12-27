@@ -442,7 +442,20 @@
  "repo": "https://github.com/frenkiofficial/ai-pet-care-reminder-writer",
  "desc": "Writes pet care reminders, grooming offers and food reorder nudges for vet clinics and pet shops on WhatsApp, SMS or email, with owner price after discount and reply actions."
 }
- ],"specialties": [
+ ,
+   {
+    "name": "Salon Queue Manager",
+    "live": "https://frenkiofficial.github.io/salon-queue-manager/",
+    "repo": "https://github.com/frenkiofficial/salon-queue-manager",
+    "desc": "Salon/barbershop front-desk queue with wait estimates from real service durations, call-next, walk-ins, and checkout revenue."
+   },
+   {
+    "name": "Workshop Job Board",
+    "live": "https://frenkiofficial.github.io/workshop-job-board/",
+    "repo": "https://github.com/frenkiofficial/workshop-job-board",
+    "desc": "Auto/motorcycle workshop job board from booked in to collected, with mechanic assignment, estimates, and overdue-promise flags."
+   }
+  ],"specialties": [
    "Websites & Online Stores",
    "Social Media Management",
    "AI Agents & Outreach",
