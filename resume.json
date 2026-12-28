@@ -489,6 +489,18 @@
     "live": "https://frenkiofficial.github.io/workshop-job-board/",
     "repo": "https://github.com/frenkiofficial/workshop-job-board",
     "desc": "Auto/motorcycle workshop job board from booked in to collected, with mechanic assignment, estimates, and overdue-promise flags."
+   },
+   {
+    "name": "AI Travel Itinerary Writer",
+    "live": "https://frenkiofficial.github.io/ai-travel-itinerary-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-travel-itinerary-writer",
+    "desc": "Day-by-day travel itineraries with pace, style, and per-person budget estimates."
+   },
+   {
+    "name": "AI Tutor Lesson Writer",
+    "live": "https://frenkiofficial.github.io/ai-tutor-lesson-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-tutor-lesson-writer",
+    "desc": "Four-week tutor lesson plans with honest monthly pricing for students and parents."
    }
   ],
   "specialties": [
