@@ -3,7 +3,7 @@
   "about_me": "I build websites and online stores for small businesses, manage social media, and build AI agents that find customers for you. From a modern landing page to a full store setup — domain, products, images, payments — I deliver ready-to-use work you can take over.\n\nI also automate the busywork: WhatsApp auto-replies with recaps, tidy data and reports, transcripts, SEO articles, and presentations. If it can be automated, I can build it.",
   "accounts": {
    "github": "https://github.com/frenkiofficial",
-   "huggingface": "https://huggingface.co/frenkiofficial",
+   "huggingface": "https://huggingface.co/devfrenki",
    "telegram": "https://t.me/FrenkiOfficial",
    "twitter": "https://twitter.com/officialfrenki"
   },
@@ -15,7 +15,8 @@
    "AI Agents & Outreach – Agents that find sponsors and customers, verify them, and draft personal outreach emails.",
    "Business Automation – WhatsApp auto-replies with recaps, automated reports, and tidy data workflows using Python & Google Sheets.",
    "Telegram Bots & AI Chatbots – Intelligent bots that handle customer service automatically.",
-   "Web Scraping & Automation – Utilizing Selenium & Python to extract real-time data from various sources."
+   "Web Scraping & Automation – Utilizing Selenium & Python to extract real-time data from various sources.",
+   "AI Certifications – Certified by Google (Generative AI), OpenAI Academy (AI Foundations), Anthropic (Building with the Claude API; Claude Code in Action), and Hugging Face (Fundamentals of Agents), December 2026."
   ],
   "field": "Web Developer | AI Agent Builder | Business Automation",
   "freelance_info": "Available for freelance projects for international clients — websites, online stores, social media management, and AI agents. See selected work above.",
@@ -332,117 +333,151 @@
     "live": "https://frenkiofficial.github.io/ai-job-posting-writer/",
     "repo": "https://github.com/frenkiofficial/ai-job-posting-writer",
     "desc": "Draft a clear, inclusive job posting in minutes: role summary, duties, must-have skills, perks, and how to apply, with a posting-quality score and checklist."
-    },
-    {
-      "name": "Warehouse Picking List",
-      "live": "https://frenkiofficial.github.io/warehouse-picking-list/",
-      "repo": "https://github.com/frenkiofficial/warehouse-picking-list",
-      "desc": "Pick shop orders shelf by shelf: shelf locations and quantities, tick-off picking, per-order progress, ready-to-pack detection, and a fastest-route hint."
-    },
-    {
-      "name": "Customer Credit Ledger",
-      "live": "https://frenkiofficial.github.io/customer-credit-ledger/",
-      "repo": "https://github.com/frenkiofficial/customer-credit-ledger",
-      "desc": "A shop credit book that tracks itself: customer balances, instalments, due dates, overdue flags, payment history, search, and filters."
-    },
-    {
-      "name": "AI Customer Win-Back Writer",
-      "live": "https://frenkiofficial.github.io/ai-customer-winback-writer/",
-      "repo": "https://github.com/frenkiofficial/ai-customer-winback-writer",
-      "desc": "Bring lapsed customers back with a personal message, not a blast: WhatsApp, email, and SMS win-back variants referencing their last purchase, with a readiness score, checklist, and one-click copy."
-    },
-    {
-      "name": "AI Product Launch Announcer",
-      "live": "https://frenkiofficial.github.io/ai-product-launch-announcer/",
-      "repo": "https://github.com/frenkiofficial/ai-product-launch-announcer",
-      "desc": "Announce a product launch on every channel from one form: Instagram, WhatsApp, email, and X posts with launch pricing, promo code, readiness checklist, and one-click copy."
-      },
-      {
-        "name": "Inventory Reorder Planner",
-        "live": "https://frenkiofficial.github.io/inventory-reorder-planner/",
-        "repo": "https://github.com/frenkiofficial/inventory-reorder-planner",
-        "desc": "A stock reorder planner for a small shop: reorder points from daily sales and supplier lead time, suggested order quantities rounded to supplier packs, and a purchase-order draft with live totals."
-      },
-      {
-        "name": "Delivery Route Planner",
-        "live": "https://frenkiofficial.github.io/delivery-route-planner/",
-        "repo": "https://github.com/frenkiofficial/delivery-route-planner",
-        "desc": "Sequence a day of local deliveries by nearest stop, with leg distances, arrival times and delivered tracking, plus an urgent-stop insert that re-sequences the whole route."
-      },
-      {
-        "name": "AI Google Business Post Writer",
-        "live": "https://frenkiofficial.github.io/ai-google-business-post-writer/",
-        "repo": "https://github.com/frenkiofficial/ai-google-business-post-writer",
-        "desc": "Turn one update into a ready-to-publish Google Business Profile post: offer, event, product and what's-new types, a Google-style preview card, three variants and a local-search checklist."
-      },
-      {
-        "name": "AI Subscription Reminder Writer",
-        "live": "https://frenkiofficial.github.io/ai-subscription-reminder-writer/",
-        "repo": "https://github.com/frenkiofficial/ai-subscription-reminder-writer",
-        "desc": "Renewal reminders that keep members: WhatsApp, email and SMS variants with price, date and perk up front, stay-discount pricing, a 14-day reminder schedule and a send checklist."
-    },
+   },
+   {
+    "name": "Warehouse Picking List",
+    "live": "https://frenkiofficial.github.io/warehouse-picking-list/",
+    "repo": "https://github.com/frenkiofficial/warehouse-picking-list",
+    "desc": "Pick shop orders shelf by shelf: shelf locations and quantities, tick-off picking, per-order progress, ready-to-pack detection, and a fastest-route hint."
+   },
+   {
+    "name": "Customer Credit Ledger",
+    "live": "https://frenkiofficial.github.io/customer-credit-ledger/",
+    "repo": "https://github.com/frenkiofficial/customer-credit-ledger",
+    "desc": "A shop credit book that tracks itself: customer balances, instalments, due dates, overdue flags, payment history, search, and filters."
+   },
+   {
+    "name": "AI Customer Win-Back Writer",
+    "live": "https://frenkiofficial.github.io/ai-customer-winback-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-customer-winback-writer",
+    "desc": "Bring lapsed customers back with a personal message, not a blast: WhatsApp, email, and SMS win-back variants referencing their last purchase, with a readiness score, checklist, and one-click copy."
+   },
+   {
+    "name": "AI Product Launch Announcer",
+    "live": "https://frenkiofficial.github.io/ai-product-launch-announcer/",
+    "repo": "https://github.com/frenkiofficial/ai-product-launch-announcer",
+    "desc": "Announce a product launch on every channel from one form: Instagram, WhatsApp, email, and X posts with launch pricing, promo code, readiness checklist, and one-click copy."
+   },
+   {
+    "name": "Inventory Reorder Planner",
+    "live": "https://frenkiofficial.github.io/inventory-reorder-planner/",
+    "repo": "https://github.com/frenkiofficial/inventory-reorder-planner",
+    "desc": "A stock reorder planner for a small shop: reorder points from daily sales and supplier lead time, suggested order quantities rounded to supplier packs, and a purchase-order draft with live totals."
+   },
+   {
+    "name": "Delivery Route Planner",
+    "live": "https://frenkiofficial.github.io/delivery-route-planner/",
+    "repo": "https://github.com/frenkiofficial/delivery-route-planner",
+    "desc": "Sequence a day of local deliveries by nearest stop, with leg distances, arrival times and delivered tracking, plus an urgent-stop insert that re-sequences the whole route."
+   },
+   {
+    "name": "AI Google Business Post Writer",
+    "live": "https://frenkiofficial.github.io/ai-google-business-post-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-google-business-post-writer",
+    "desc": "Turn one update into a ready-to-publish Google Business Profile post: offer, event, product and what's-new types, a Google-style preview card, three variants and a local-search checklist."
+   },
+   {
+    "name": "AI Subscription Reminder Writer",
+    "live": "https://frenkiofficial.github.io/ai-subscription-reminder-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-subscription-reminder-writer",
+    "desc": "Renewal reminders that keep members: WhatsApp, email and SMS variants with price, date and perk up front, stay-discount pricing, a 14-day reminder schedule and a send checklist."
+   },
    {
     "name": "Clinic Queue Manager",
-      "live": "https://frenkiofficial.github.io/clinic-queue-manager/",
-      "repo": "https://github.com/frenkiofficial/clinic-queue-manager",
-      "desc": "Front-desk queue board for a clinic: urgent-first calling, wait estimates from who's ahead, status flow from waiting to done, walk-ins and live search."
-    },
-    {
-      "name": "Parcel Return Tracker",
-      "live": "https://frenkiofficial.github.io/parcel-return-tracker/",
-      "repo": "https://github.com/frenkiofficial/parcel-return-tracker",
-      "desc": "Returns desk for an online store: follow parcels from request to refund, pending-refund totals, 14-day deadline countdowns and due-soon alerts."
-    },
-    {
-      "name": "AI Landing Page Copy Writer",
-      "live": "https://frenkiofficial.github.io/ai-landing-page-copy-writer/",
-      "repo": "https://github.com/frenkiofficial/ai-landing-page-copy-writer",
-      "desc": "Turn one product and one clear benefit into landing page copy: three headline angles, subheadline, proof, offer, guarantee, and a specific call to action — with a page-readiness checklist."
-    },
-    {
-      "name": "AI Event Invitation Writer",
-      "live": "https://frenkiofficial.github.io/ai-event-invitation-writer/",
-      "repo": "https://github.com/frenkiofficial/ai-event-invitation-writer",
-      "desc": "Write event invitations for WhatsApp, email, and Instagram: what, when, where, ticket price, plus-one rule, and RSVP deadline in one clear message, with three variants per event."
-      },
-      {
-        "name": "Course Class Manager",
-        "live": "https://frenkiofficial.github.io/course-class-manager/",
-        "repo": "https://github.com/frenkiofficial/course-class-manager",
-        "desc": "Class board for a learning centre with rosters, seats left, sessions remaining, enrolment and session tracking."
-      },
-      {
-        "name": "Supplier Purchase Tracker",
-        "live": "https://frenkiofficial.github.io/supplier-purchase-tracker/",
-        "repo": "https://github.com/frenkiofficial/supplier-purchase-tracker",
-        "desc": "Purchase-order board tracking supplier orders, in-transit value, invoices due and overdue payments."       },       {         "name": "Petalia brews & bites — Café Concept Demo",         "live": "https://frenkiofficial.github.io/petalia-brews-bites-demo/",         "repo": "https://github.com/frenkiofficial/petalia-brews-bites-demo",         "desc": "Concept website for a Korean-style bakery café in Lakeway, Austin found on Google Maps: menu filters, live open/closed status, loyalty stamp card demo, hours, directions and click-to-call." }, { "name": "Brewja Cafe — Bilingual Café Concept Demo", "live": "https://frenkiofficial.github.io/brewja-cafe-demo/", "repo": "https://github.com/frenkiofficial/brewja-cafe-demo", "desc": "English/Spanish concept website for a mobile coffee van in Kyle, Texas found on Google Maps: language toggle, menu filters with prices, live open/closed status, order-ahead, hours and directions."
-    },
-  {"name":"KUKIS Factories — Bakery Café Concept Demo","live":"https://frenkiofficial.github.io/kukis-factories-demo/","repo":"https://github.com/frenkiofficial/kukis-factories-demo","desc":"Concept website for a croissant bakery café in Bukittinggi, West Sumatra found on Google Maps: menu filters, live open/closed status, WhatsApp ordering, hours and directions."},{"name":"Naluri Coffee — Café Concept Demo","live":"https://frenkiofficial.github.io/naluri-coffee-demo/","repo":"https://github.com/frenkiofficial/naluri-coffee-demo","desc":"Concept website for a two-branch café in Bukittinggi and Solok, West Sumatra: real photos, menu filters, gallery, live open/closed status, WhatsApp and directions."},{"name":"AI Salon Appointment Writer","live":"https://frenkiofficial.github.io/ai-salon-appointment-writer/","repo":"https://github.com/frenkiofficial/ai-salon-appointment-writer","desc":"Salon appointment reminders and offers for WhatsApp, SMS and email: three message variants, discount price, character count and a send-readiness score, with one-click copy."},{"name":"AI Real Estate Listing Writer","live":"https://frenkiofficial.github.io/ai-real-estate-listing-writer/","repo":"https://github.com/frenkiofficial/ai-real-estate-listing-writer","desc":"Property listing writer for portals, Instagram and WhatsApp: three listing variants, price per sq ft, character count and a listing-readiness score, with one-click copy."},
-    {
-      "name": "Laundry Order Tracker",
-      "live": "https://frenkiofficial.github.io/laundry-order-tracker/",
-      "repo": "https://github.com/frenkiofficial/laundry-order-tracker",
-      "desc": "Track every laundry order from drop-off to pickup: service and weight pricing, stage tracker, overdue flags, ready-for-pickup shelf, and the unpaid balance still owed at the counter."
-    },
-    {
-      "name": "Catering Order Planner",
-      "live": "https://frenkiofficial.github.io/catering-order-planner/",
-      "repo": "https://github.com/frenkiofficial/catering-order-planner",
-      "desc": "Plan catering events by guest count: package quotes with add-ons and deposits, balance due, per-guest cost, and a prep plan for mains, drinks, and desserts that updates as guests change."
-    },
-{
- "name": "AI Gym Membership Writer",
- "live": "https://frenkiofficial.github.io/ai-gym-membership-writer/",
- "repo": "https://github.com/frenkiofficial/ai-gym-membership-writer",
- "desc": "Writes gym renewal reminders, trial invitations and win-back messages for WhatsApp, SMS or email, with member price after discount, perks and reply actions."
-},
-{
- "name": "AI Pet Care Reminder Writer",
- "live": "https://frenkiofficial.github.io/ai-pet-care-reminder-writer/",
- "repo": "https://github.com/frenkiofficial/ai-pet-care-reminder-writer",
- "desc": "Writes pet care reminders, grooming offers and food reorder nudges for vet clinics and pet shops on WhatsApp, SMS or email, with owner price after discount and reply actions."
-}
- ,
+    "live": "https://frenkiofficial.github.io/clinic-queue-manager/",
+    "repo": "https://github.com/frenkiofficial/clinic-queue-manager",
+    "desc": "Front-desk queue board for a clinic: urgent-first calling, wait estimates from who's ahead, status flow from waiting to done, walk-ins and live search."
+   },
+   {
+    "name": "Parcel Return Tracker",
+    "live": "https://frenkiofficial.github.io/parcel-return-tracker/",
+    "repo": "https://github.com/frenkiofficial/parcel-return-tracker",
+    "desc": "Returns desk for an online store: follow parcels from request to refund, pending-refund totals, 14-day deadline countdowns and due-soon alerts."
+   },
+   {
+    "name": "AI Landing Page Copy Writer",
+    "live": "https://frenkiofficial.github.io/ai-landing-page-copy-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-landing-page-copy-writer",
+    "desc": "Turn one product and one clear benefit into landing page copy: three headline angles, subheadline, proof, offer, guarantee, and a specific call to action — with a page-readiness checklist."
+   },
+   {
+    "name": "AI Event Invitation Writer",
+    "live": "https://frenkiofficial.github.io/ai-event-invitation-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-event-invitation-writer",
+    "desc": "Write event invitations for WhatsApp, email, and Instagram: what, when, where, ticket price, plus-one rule, and RSVP deadline in one clear message, with three variants per event."
+   },
+   {
+    "name": "Course Class Manager",
+    "live": "https://frenkiofficial.github.io/course-class-manager/",
+    "repo": "https://github.com/frenkiofficial/course-class-manager",
+    "desc": "Class board for a learning centre with rosters, seats left, sessions remaining, enrolment and session tracking."
+   },
+   {
+    "name": "Supplier Purchase Tracker",
+    "live": "https://frenkiofficial.github.io/supplier-purchase-tracker/",
+    "repo": "https://github.com/frenkiofficial/supplier-purchase-tracker",
+    "desc": "Purchase-order board tracking supplier orders, in-transit value, invoices due and overdue payments."
+   },
+   {
+    "name": "Petalia brews & bites — Café Concept Demo",
+    "live": "https://frenkiofficial.github.io/petalia-brews-bites-demo/",
+    "repo": "https://github.com/frenkiofficial/petalia-brews-bites-demo",
+    "desc": "Concept website for a Korean-style bakery café in Lakeway, Austin found on Google Maps: menu filters, live open/closed status, loyalty stamp card demo, hours, directions and click-to-call."
+   },
+   {
+    "name": "Brewja Cafe — Bilingual Café Concept Demo",
+    "live": "https://frenkiofficial.github.io/brewja-cafe-demo/",
+    "repo": "https://github.com/frenkiofficial/brewja-cafe-demo",
+    "desc": "English/Spanish concept website for a mobile coffee van in Kyle, Texas found on Google Maps: language toggle, menu filters with prices, live open/closed status, order-ahead, hours and directions."
+   },
+   {
+    "name": "KUKIS Factories — Bakery Café Concept Demo",
+    "live": "https://frenkiofficial.github.io/kukis-factories-demo/",
+    "repo": "https://github.com/frenkiofficial/kukis-factories-demo",
+    "desc": "Concept website for a croissant bakery café in Bukittinggi, West Sumatra found on Google Maps: menu filters, live open/closed status, WhatsApp ordering, hours and directions."
+   },
+   {
+    "name": "Naluri Coffee — Café Concept Demo",
+    "live": "https://frenkiofficial.github.io/naluri-coffee-demo/",
+    "repo": "https://github.com/frenkiofficial/naluri-coffee-demo",
+    "desc": "Concept website for a two-branch café in Bukittinggi and Solok, West Sumatra: real photos, menu filters, gallery, live open/closed status, WhatsApp and directions."
+   },
+   {
+    "name": "AI Salon Appointment Writer",
+    "live": "https://frenkiofficial.github.io/ai-salon-appointment-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-salon-appointment-writer",
+    "desc": "Salon appointment reminders and offers for WhatsApp, SMS and email: three message variants, discount price, character count and a send-readiness score, with one-click copy."
+   },
+   {
+    "name": "AI Real Estate Listing Writer",
+    "live": "https://frenkiofficial.github.io/ai-real-estate-listing-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-real-estate-listing-writer",
+    "desc": "Property listing writer for portals, Instagram and WhatsApp: three listing variants, price per sq ft, character count and a listing-readiness score, with one-click copy."
+   },
+   {
+    "name": "Laundry Order Tracker",
+    "live": "https://frenkiofficial.github.io/laundry-order-tracker/",
+    "repo": "https://github.com/frenkiofficial/laundry-order-tracker",
+    "desc": "Track every laundry order from drop-off to pickup: service and weight pricing, stage tracker, overdue flags, ready-for-pickup shelf, and the unpaid balance still owed at the counter."
+   },
+   {
+    "name": "Catering Order Planner",
+    "live": "https://frenkiofficial.github.io/catering-order-planner/",
+    "repo": "https://github.com/frenkiofficial/catering-order-planner",
+    "desc": "Plan catering events by guest count: package quotes with add-ons and deposits, balance due, per-guest cost, and a prep plan for mains, drinks, and desserts that updates as guests change."
+   },
+   {
+    "name": "AI Gym Membership Writer",
+    "live": "https://frenkiofficial.github.io/ai-gym-membership-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-gym-membership-writer",
+    "desc": "Writes gym renewal reminders, trial invitations and win-back messages for WhatsApp, SMS or email, with member price after discount, perks and reply actions."
+   },
+   {
+    "name": "AI Pet Care Reminder Writer",
+    "live": "https://frenkiofficial.github.io/ai-pet-care-reminder-writer/",
+    "repo": "https://github.com/frenkiofficial/ai-pet-care-reminder-writer",
+    "desc": "Writes pet care reminders, grooming offers and food reorder nudges for vet clinics and pet shops on WhatsApp, SMS or email, with owner price after discount and reply actions."
+   },
    {
     "name": "Salon Queue Manager",
     "live": "https://frenkiofficial.github.io/salon-queue-manager/",
@@ -455,7 +490,8 @@
     "repo": "https://github.com/frenkiofficial/workshop-job-board",
     "desc": "Auto/motorcycle workshop job board from booked in to collected, with mechanic assignment, estimates, and overdue-promise flags."
    }
-  ],"specialties": [
+  ],
+  "specialties": [
    "Websites & Online Stores",
    "Social Media Management",
    "AI Agents & Outreach",
@@ -481,6 +517,35 @@
    "Gemini AI",
    "Linux",
    "VPS Ubuntu"
+  ],
+  "certifications": [
+   {
+    "issuer": "Google",
+    "name": "Introduction to Generative AI",
+    "date": "2026-12-27"
+   },
+   {
+    "issuer": "OpenAI Academy",
+    "name": "AI Foundations",
+    "date": "2026-12-27",
+    "url": "https://oaiacademy.credential.net/65d0c048-bfee-4887-a83f-1cb4b9ae0b53"
+   },
+   {
+    "issuer": "Anthropic",
+    "name": "Building with the Claude API",
+    "date": "2026-12-28"
+   },
+   {
+    "issuer": "Anthropic",
+    "name": "Claude Code in Action",
+    "date": "2026-12-28"
+   },
+   {
+    "issuer": "Hugging Face",
+    "name": "Fundamentals of Agents — Certificate of Achievement",
+    "date": "2026-12-28",
+    "url": "https://huggingface.co/devfrenki"
+   }
   ]
  },
  "success": true
