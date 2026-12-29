@@ -501,6 +501,18 @@
     "live": "https://frenkiofficial.github.io/ai-tutor-lesson-writer/",
     "repo": "https://github.com/frenkiofficial/ai-tutor-lesson-writer",
     "desc": "Four-week tutor lesson plans with honest monthly pricing for students and parents."
+    },
+    {
+      "name": "Bakery Preorder Manager",
+      "live": "https://frenkiofficial.github.io/bakery-preorder-manager/",
+      "repo": "https://github.com/frenkiofficial/bakery-preorder-manager",
+      "desc": "Bakery preorder board with pickup order, bake status, deposits and balances due at the counter."
+    },
+    {
+      "name": "Cleaning Service Scheduler",
+      "live": "https://frenkiofficial.github.io/cleaning-service-scheduler/",
+      "repo": "https://github.com/frenkiofficial/cleaning-service-scheduler",
+      "desc": "Cleaning crew day schedule with hourly-rate pricing, job status, deposits and unpaid finished jobs."
    }
   ],
   "specialties": [
