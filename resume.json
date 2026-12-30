@@ -513,6 +513,18 @@
       "live": "https://frenkiofficial.github.io/cleaning-service-scheduler/",
       "repo": "https://github.com/frenkiofficial/cleaning-service-scheduler",
       "desc": "Cleaning crew day schedule with hourly-rate pricing, job status, deposits and unpaid finished jobs."
+    },
+    {
+      "name": "AI Wedding Planner Writer",
+      "live": "https://frenkiofficial.github.io/ai-wedding-planner-writer/",
+      "repo": "https://github.com/frenkiofficial/ai-wedding-planner-writer",
+      "desc": "Turns a couple, venue, and guest count into a wedding planning package with per-guest pricing and a four-phase timeline, ready to send after a first call."
+    },
+    {
+      "name": "AI Fitness Coach Writer",
+      "live": "https://frenkiofficial.github.io/ai-fitness-coach-writer/",
+      "repo": "https://github.com/frenkiofficial/ai-fitness-coach-writer",
+      "desc": "Turns a goal, starting level, and weekly rhythm into a coaching program with total pricing and a four-phase structure, ready to send to a new client."
    }
   ],
   "specialties": [
