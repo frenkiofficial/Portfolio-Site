@@ -525,6 +525,18 @@
       "live": "https://frenkiofficial.github.io/ai-fitness-coach-writer/",
       "repo": "https://github.com/frenkiofficial/ai-fitness-coach-writer",
       "desc": "Turns a goal, starting level, and weekly rhythm into a coaching program with total pricing and a four-phase structure, ready to send to a new client."
+   },
+   {
+    "name": "Pharmacy Stock Tracker",
+    "live": "https://frenkiofficial.github.io/pharmacy-stock-tracker/",
+    "repo": "https://github.com/frenkiofficial/pharmacy-stock-tracker",
+    "desc": "Pharmacy shelf stock with low-stock reorder points, expiry flags, days of cover and stock value."
+   },
+   {
+    "name": "Taxi Fleet Dispatch",
+    "live": "https://frenkiofficial.github.io/taxi-fleet-dispatch/",
+    "repo": "https://github.com/frenkiofficial/taxi-fleet-dispatch",
+    "desc": "Taxi dispatch board with trips by pickup time, driver and vehicle assignment, status flow and distance-based fares."
    }
   ],
   "specialties": [
