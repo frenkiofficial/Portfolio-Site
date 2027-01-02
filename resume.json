@@ -549,6 +549,18 @@
       "live": "https://frenkiofficial.github.io/ai-language-school-writer/",
       "repo": "https://github.com/frenkiofficial/ai-language-school-writer",
       "desc": "Language school enrolment offer writer with total lessons, lesson hours, discounted total, and three copy-ready variants."
+      },
+      {
+        "name": "Pet Grooming Scheduler",
+        "live": "https://frenkiofficial.github.io/pet-grooming-scheduler/",
+        "repo": "https://github.com/frenkiofficial/pet-grooming-scheduler",
+        "desc": "One-day grooming board for a pet salon: appointments by time, groomer and service, a Booked to Completed status flow, ready-for-pickup tracking and booked revenue."
+      },
+      {
+        "name": "Bookstore Inventory Manager",
+        "live": "https://frenkiofficial.github.io/bookstore-inventory-manager/",
+        "repo": "https://github.com/frenkiofficial/bookstore-inventory-manager",
+        "desc": "Shelf inventory for an independent bookstore: copies and retail stock value, weeks of cover per title, low-stock flags and reorder suggestions sized to three weeks of sales."
    }
   ],
   "specialties": [
